@@ -20,9 +20,10 @@ export const skills: Skill[] = [
   { name: "Redux", category: "frontend" },
   { name: "Tailwind CSS", category: "frontend" },
   { name: "Vite", category: "frontend" },
+  { name: "React Native", category: "frontend" },
   { name: "Qt", category: "frontend" },
 
-  // Backendsj
+  // Backend ja rajapinnat
   { name: "Node.js", category: "backend" },
   { name: "Express", category: "backend" },
   { name: "FastAPI", category: "backend" },
@@ -33,6 +34,8 @@ export const skills: Skill[] = [
   { name: "RAG", category: "ai" },
   { name: "OpenAI API", category: "ai" },
   { name: "Gemini API", category: "ai" },
+  { name: "Claude", category: "ai" },
+  { name: "GitHub Copilot", category: "ai" },
   { name: "ChromaDB", category: "ai" },
   { name: "Apache Spark", category: "ai" },
 
@@ -43,9 +46,16 @@ export const skills: Skill[] = [
 
   // Pilvi ja DevOps
   { name: "Azure", category: "cloud" },
+  { name: "Linux", category: "cloud" },
   { name: "Google Cloud Storage", category: "cloud" },
   { name: "Docker", category: "cloud" },
+  { name: "Docker Compose", category: "cloud" },
+  { name: "Kubernetes", category: "cloud" },
+  { name: "Terraform", category: "cloud" },
+  { name: "Ansible", category: "cloud" },
   { name: "GitHub Actions", category: "cloud" },
+  { name: "CI/CD", category: "cloud" },
+  { name: "CSC cloud", category: "cloud" },
   { name: "Netlify", category: "cloud" },
   { name: "Render", category: "cloud" },
 
@@ -53,5 +63,6 @@ export const skills: Skill[] = [
   { name: "Git", category: "tools" },
   { name: "GitHub", category: "tools" },
   { name: "CMake", category: "tools" },
+  { name: "Automated testing", category: "tools" },
   { name: "Agile / Scrum", category: "tools" },
 ];
